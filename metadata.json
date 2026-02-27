@@ -1,0 +1,5 @@
+{
+  "name": "ProNRI - Your AI NRI Guide",
+  "description": "A specialized AI chatbot for Non-Resident Indians (NRIs) providing real-time updates on Indian taxation, property laws, investment regulations, and visas using Google Search grounding.",
+  "requestFramePermissions": []
+}
